@@ -2,18 +2,7 @@
 
 ## Overview
 
-Manually logging into websites can be time-consuming, especially if you have multiple accounts to manage. The Auto-Login tool is designed to streamline your web interactions. Whether you need to access personal accounts, perform routine website monitoring, or conduct testing, this script provides a convenient solution.
-
-## Key Features
-
-- **Effortless Automation:** Say goodbye to manual logins. This script automates the entire login process, from navigating to the login page to submitting your credentials.
-
-- **Customizable:** Easily adapt the script to work with a wide range of websites. Customize it to suit the specific structure and elements of the login page.
-
-- **Time-Saver:** By automating login procedures, you'll free up valuable time for more important tasks, reducing the burden of repetitive logins.
-
-- **Secure and Responsible:** Designed for legitimate use, this script promotes responsible automation practices and ethical web interaction. Please use it only for authorized and ethical purposes.
-
+Manually logging into
 - **Feedback and Monitoring:** The script provides feedback on login outcomes, allowing you to monitor the results of login attempts efficiently.
 
 ## Prerequisites
